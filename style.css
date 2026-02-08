@@ -1,0 +1,19 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 15px;
+    background: #f4f6f8;
+}
+input{
+    padding: 8px;
+    width: 200px;
+}
+button{
+    padding: 8px;
+    margin-left: 5px 8px;
+}
+li{
+    margin: 10px;
+    text-align: left;
+    font-size: 18px;
+}
